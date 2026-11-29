@@ -65,3 +65,5 @@ public/sw.js.map
 .vs/tasks.vs.json
 .github/workflows/ci.yml
 /docs
+.prisma-composer/
+.alchemy/
